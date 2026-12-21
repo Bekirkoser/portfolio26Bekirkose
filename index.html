@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link rel="icon" href="data:," />
     <title>Bekir Köse — Interactive Portfolio</title>
-    <script type="module" crossorigin src="./assets/index-DgE9qq6u.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bbzm-nFh.css">
+    <script type="module" crossorigin src="./assets/index-C5ceqU3l.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DsIZ6vzM.css">
   </head>
   <body>
     <section id="stage">
@@ -15,8 +15,7 @@
         <div class="orb"></div>
       </div>
       <header>
-        <a class="brand" href="#stage">Bekir Köse</a
-        ><span id="role"></span>
+        <a class="brand" href="#stage">Bekir Köse</a><span id="role"></span>
         <a class="reel" href="#showreel"><b>▶</b> Showreel</a>
         <div class="lang"><button>EN</button><button>TR</button></div>
         <button id="menu" aria-controls="nav" aria-expanded="false">
@@ -27,6 +26,11 @@
       <button id="grab" hidden aria-label="Ball"></button>
       <div id="hint"></div>
       <footer>
+        <div id="gravity" hidden>
+          <label for="gravity-range">Gravity</label>
+          <input id="gravity-range" type="range" min="8" max="48" value="26" />
+          <output for="gravity-range"></output>
+        </div>
         <a href="#showreel" id="enter"
           ><span></span
           ><svg viewBox="0 0 24 24"><path d="M12 2v19m-7-7 7 7 7-7" /></svg
