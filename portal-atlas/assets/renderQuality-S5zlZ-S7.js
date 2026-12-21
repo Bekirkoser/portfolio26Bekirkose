@@ -1,0 +1,1 @@
+function e(){let e=matchMedia(`(pointer: coarse)`).matches,t=innerWidth*innerHeight;return Math.min(devicePixelRatio,e?1.2:1.5,Math.max(.8,Math.sqrt((e?85e4:225e4)/Math.max(1,t))))}export{e as t};
