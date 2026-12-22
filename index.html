@@ -5,10 +5,11 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link rel="icon" href="data:," />
     <title>Bekir Köse — Interactive Portfolio</title>
-    <script type="module" crossorigin src="./assets/main-BVd2ajB1.js"></script>
+    <script type="module" crossorigin src="./assets/main-DSGW9VZ4.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/content-DCMRQwqj.js">
-    <link rel="modulepreload" crossorigin href="./assets/style-D0oFuQq6.js">
-    <link rel="stylesheet" crossorigin href="./assets/style-Dn1PeXba.css">
+    <link rel="modulepreload" crossorigin href="./assets/style-DFHIvdBx.js">
+    <link rel="stylesheet" crossorigin href="./assets/style-BalBXjt-.css">
+    <link rel="stylesheet" crossorigin href="./assets/main-CqLkQ6kb.css">
   </head>
   <body>
     <section id="stage">
@@ -27,12 +28,21 @@
       </header>
       <nav id="nav" hidden></nav>
       <button id="grab" hidden aria-label="Ball"></button>
-      <div id="hint"></div>
+      <div id="hint" aria-live="polite"></div>
+      <div id="reel" hidden>
+        <output for="scrub"></output>
+        <input id="scrub" type="range" min="0" max="1" step="1" value="0" />
+        <button id="play"></button>
+      </div>
       <footer>
         <div id="gravity" hidden>
           <label for="gravity-range">Gravity</label>
-          <input id="gravity-range" type="range" min="8" max="48" value="26" />
+          <input id="gravity-range" type="range" min="0" max="48" value="26" />
           <output for="gravity-range"></output>
+        </div>
+        <div id="cues" hidden>
+          <button id="body"></button>
+          <button id="stop"></button>
         </div>
         <a href="#showreel" id="enter"
           ><span></span
